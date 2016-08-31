@@ -1,9 +1,9 @@
-1) UML Class diagram for the below scenario:
-Chat application:
+1) Chat application:
 A user can create an account and add friends using their mobile number or email id.
 User can chat with any individual from his friends list, User can also create groups
 and invite his friends to join the group. In addition to that, media like images, video,
 location can be shared with friends and group.
+UML Class diagram for the below scenario:
 
 URL-https://drive.google.com/open?id=0BxtfmXw62wrMX2wzWV9wR0RoclU
 
