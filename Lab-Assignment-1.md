@@ -11,6 +11,7 @@ URL-https://drive.google.com/open?id=0BxtfmXw62wrMX2wzWV9wR0RoclU
 the analytics graph.
 
 URL - [https://drive.google.com/open?id=0BxtfmXw62wrMaHFpQ1RYRDd1STA](https://drive.google.com/open?id=0BxtfmXw62wrMaHFpQ1RYRDd1STA)
+
 3) Create Wiki page. Create a wiki page for your lab assignment through Github.
 
 URL - https://github.com/ankiw/Lab1-Assignment-ASE
@@ -21,5 +22,6 @@ Create 2 (Source and Documentation) directories in local github.
 Put the screenshots of class diagram and analytics graph under documentation
 directory in the local windows Github and sync it to remote Github.
 
-URL - https://github.com/ankiw/Lab1-Assignment-ASE
- URL - https://drive.google.com/drive/u/0/folders/0BxtfmXw62wrMRDhWRkYyY0FyaTA
+LOCAL GITHUB-[https://drive.google.com/open?id=0BxtfmXw62wrMVXZJZW00QnIxa2s](https://drive.google.com/open?id=0BxtfmXw62wrMVXZJZW00QnIxa2s)
+
+REMOTE GITHUB-[https://drive.google.com/open?id=0BxtfmXw62wrMNXlBcXExb3EzZU0](https://drive.google.com/open?id=0BxtfmXw62wrMNXlBcXExb3EzZU0)
