@@ -10,7 +10,7 @@ URL-https://drive.google.com/open?id=0BxtfmXw62wrMX2wzWV9wR0RoclU
 2) Create ZenHub Tool Account. Create a board, 3 iterations, at least 5 tasks and show
 the analytics graph.
 
-URL - https://drive.google.com/drive/u/0/folders/0BxtfmXw62wrMRDhWRkYyY0FyaTA
+URL - [https://drive.google.com/open?id=0BxtfmXw62wrMRDhWRkYyY0FyaTA](https://drive.google.com/open?id=0BxtfmXw62wrMRDhWRkYyY0FyaTA)
 
 3) Create Wiki page. Create a wiki page for your lab assignment through Github.
 
