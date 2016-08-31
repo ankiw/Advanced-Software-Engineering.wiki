@@ -5,13 +5,22 @@ User can chat with any individual from his friends list, User can also create gr
 and invite his friends to join the group. In addition to that, media like images, video,
 location can be shared with friends and group.
 
+URL-
+
+
 2) Create ZenHub Tool Account. Create a board, 3 iterations, at least 5 tasks and show
 the analytics graph.
 
+URL - https://drive.google.com/drive/u/0/folders/0BxtfmXw62wrMRDhWRkYyY0FyaTA
+
 3) Create Wiki page. Create a wiki page for your lab assignment through Github.
+
+URL - https://github.com/ankiw/Lab1-Assignment-ASE
 
 4) Create GitHub Account. Create a repository in remote Github. Clone it to local
 machine.
 Create 2 (Source and Documentation) directories in local github.
 Put the screenshots of class diagram and analytics graph under documentation
 directory in the local windows Github and sync it to remote Github.
+
+URL - https://github.com/ankiw/Lab1-Assignment-ASE
