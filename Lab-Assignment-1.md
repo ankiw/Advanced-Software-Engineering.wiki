@@ -24,4 +24,4 @@ Put the screenshots of class diagram and analytics graph under documentation
 directory in the local windows Github and sync it to remote Github.
 
 URL - https://github.com/ankiw/Lab1-Assignment-ASE
-URL - https://drive.google.com/drive/u/0/folders/0BxtfmXw62wrMRDhWRkYyY0FyaTA
+ URL - https://drive.google.com/drive/u/0/folders/0BxtfmXw62wrMRDhWRkYyY0FyaTA
