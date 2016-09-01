@@ -4,12 +4,13 @@ User can chat with any individual from his friends list, User can also create gr
 and invite his friends to join the group. In addition to that, media like images, video,
 location can be shared with friends and group.
 UML Class diagram for the below scenario:
-[[https://github.com/ankiw/Lab1-Assignment-ASE/blob/master/Documentation/Iteration%202.bmp]]
+
 URL-https://drive.google.com/open?id=0BxtfmXw62wrMX2wzWV9wR0RoclU
 
 2) Create ZenHub Tool Account. Create a board, 3 iterations, at least 5 tasks and show
 the analytics graph.
 
+[[https://github.com/ankiw/Lab1-Assignment-ASE/blob/master/Documentation/Iteration%202.bmp]]
 URL - [https://drive.google.com/open?id=0BxtfmXw62wrMaHFpQ1RYRDd1STA](https://drive.google.com/open?id=0BxtfmXw62wrMaHFpQ1RYRDd1STA)
 
 3) Create Wiki page. Create a wiki page for your lab assignment through Github.
