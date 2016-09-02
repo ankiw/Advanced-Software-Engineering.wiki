@@ -5,7 +5,7 @@ and invite his friends to join the group. In addition to that, media like images
 location can be shared with friends and group.
 UML Class diagram for the below scenario:
 
-URL-https://drive.google.com/open?id=0BxtfmXw62wrMX2wzWV9wR0RoclU
+[[https://github.com/ankiw/Lab1-Assignment-ASE/blob/master/Documentation/New%20ChatApplication_v1.3.pdf]]
 
 2) Create ZenHub Tool Account. Create a board, 3 iterations, at least 5 tasks and show
 the analytics graph.
