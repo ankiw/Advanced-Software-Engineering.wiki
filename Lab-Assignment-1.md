@@ -5,13 +5,14 @@ and invite his friends to join the group. In addition to that, media like images
 location can be shared with friends and group.
 UML Class diagram for the below scenario:
 
-[[https://github.com/ankiw/Lab1-Assignment-ASE/blob/master/Documentation/New%20ChatApplication_v1.3.pdf]]
+[[https://github.com/ankiw/Lab-Assignment-ASE/blob/master/Lab/Documentation/New%20ChatApplication_v1.3.pdf]]
 
 2) Create ZenHub Tool Account. Create a board, 3 iterations, at least 5 tasks and show
 the analytics graph.
 
 [[https://github.com/ankiw/Lab1-Assignment-ASE/blob/master/Documentation/Iteration%202.bmp]]
-URL - [https://drive.google.com/open?id=0BxtfmXw62wrMaHFpQ1RYRDd1STA](https://drive.google.com/open?id=0BxtfmXw62wrMaHFpQ1RYRDd1STA)
+[[https://github.com/ankiw/Lab-Assignment-ASE/blob/master/Lab/Documentation/Iteration1.bmp]]
+[[https://github.com/ankiw/Lab-Assignment-ASE/blob/master/Lab/Documentation/Iteration3.bmp]]
 
 3) Create Wiki page. Create a wiki page for your lab assignment through Github.
 
