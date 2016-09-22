@@ -16,7 +16,7 @@ service interaction page.
 
 [[https://github.com/ankiw/Lab-Assignment-ASE/blob/master/Lab4/Documentation/ASE2.jpg]]
 
-3.After successful login it will redirect to MainPage
+3.After successfully login it will redirect to MainPage
 
 [[https://github.com/ankiw/Lab-Assignment-ASE/blob/master/Lab4/Documentation/ASE3.jpg]]
 
