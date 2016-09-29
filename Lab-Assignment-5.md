@@ -81,3 +81,5 @@ Step 1. Make sure the video links are visible. Click on one of the video link.
 Step 2.The video should launch in respective hosted website (e.g youtube) and run 
 
 Test Results: The video successfully launches and plays on hosted website.
+
+For More Details-https://github.com/ankiw/Lab-Assignment-ASE/blob/master/LAB5/Documentation/ASE%20-%20Assignment%205.pdf
