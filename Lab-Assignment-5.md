@@ -1,5 +1,7 @@
 Question 1.Create a basic login with 2 buttons “Login” and “Register”
 
+Answer:
+
 In Emulator:
 
 [[https://github.com/ankiw/Lab-Assignment-ASE/blob/master/LAB5/Documentation/Login.jpg]]
@@ -34,21 +36,21 @@ Browser:
 
 
 
-2.Home page should have a Mashup using at least Two Web Services(refer to the web services from the following link). One of them should be from the list of knowledge services and they should bedifferentfrom the two services you used in your Lab 3 assignment.
+Question 2.Home page should have a Mashup using at least Two Web Services(refer to the web services from the following link). One of them should be from the list of knowledge services and they should bedifferentfrom the two services you used in your Lab 3 assignment.
 
-On click any link on the list it will redirect you to any videos which you select and on click Home icon you will rediect to google map which will show your location.
+Answer 2 : On click any link on the list it will redirect you to any videos which you select and on click Home icon you will rediect to google map which will show your location.
 
 [[https://github.com/ankiw/Lab-Assignment-ASE/blob/master/LAB5/Documentation/capture.png]]
 
 [[https://github.com/ankiw/Lab-Assignment-ASE/blob/master/LAB5/Documentation/map.png]]
 
 
-3.Design a good UI using a wireframe tool
+Question 3.Design a good UI using a wireframe tool
 
 [[https://github.com/ankiw/Lab-Assignment-ASE/blob/master/LAB5/Documentation/wireframes.PNG]]
 
 
-.4.Write at least 3 unit test cases related to your application
+Question 4.Write at least 3 unit test cases related to your application
 
 
 Unit Test Case
