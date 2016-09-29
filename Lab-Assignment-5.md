@@ -45,7 +45,7 @@ On click any link on the list it will redirect you to any videos which you selec
 
 3.Design a good UI using a wireframe tool
 
-
+[[https://github.com/ankiw/Lab-Assignment-ASE/blob/master/LAB5/Documentation/wireframes.PNG]]
 
 
 .4.Write at least 3 unit test cases related to your application
