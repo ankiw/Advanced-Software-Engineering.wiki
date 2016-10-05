@@ -21,4 +21,4 @@ Image is uploading using camera:
 Image is uploading using gallary:
 [[https://github.com/ankiw/Lab-Assignment-ASE/blob/master/LAB6/Documentation/ss7.png]]
 [[https://github.com/ankiw/Lab-Assignment-ASE/blob/master/LAB6/Documentation/ss3.png]]
-[[https://github.com/ankiw/Lab-Assignment-ASE/blob/master/LAB6/Documentation/SS1.png]]
+[[https://github.com/ankiw/Lab-Assignment-ASE/blob/master/LAB6/Documentation/SS1%20.png]]
