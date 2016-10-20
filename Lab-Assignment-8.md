@@ -2,7 +2,7 @@ I have created RESTful Java application for following:
 
 
  
-1.	Area of Triangle
+1.Area of Triangle
 
 [[https://github.com/ankiw/Lab-Assignment-ASE/blob/master/LAB8/Documentation/Area%20of%20Triangle1.bmp]]
 
@@ -10,8 +10,7 @@ I have created RESTful Java application for following:
 [[https://github.com/ankiw/Lab-Assignment-ASE/blob/master/LAB8/Documentation/Area%20of%20Triangle2.bmp]]
 
 
-
-2.	Area of Rectangle
+2.Area of Rectangle
 
 [[https://github.com/ankiw/Lab-Assignment-ASE/blob/master/LAB8/Documentation/Area%20of%20Rectangle1.bmp]]
 
@@ -20,7 +19,7 @@ I have created RESTful Java application for following:
 
 
 
-3.	Area of Circle
+3.Area of Circle
 
 
  [[https://github.com/ankiw/Lab-Assignment-ASE/blob/master/LAB8/Documentation/Area%20of%20Circle1.bmp]]
@@ -30,7 +29,7 @@ I have created RESTful Java application for following:
 
 
 
- 4.	Circumference of Circle
+4.Circumference of Circle
   
 
 [[https://github.com/ankiw/Lab-Assignment-ASE/blob/master/LAB8/Documentation/Cicumference%20of%20Circle1.bmp]]
@@ -44,22 +43,21 @@ Unit Test cases by using Junit
 
 
 
-1.	Test Case - Area of Rectangle
+1.Test Case - Area of Rectangle
 
 [[https://github.com/ankiw/Lab-Assignment-ASE/blob/master/LAB8/Documentation/TestCase%20Rectangle.bmp]]
 
  
-
-2.	Test Case - Area of Triangle
+2.Test Case - Area of Triangle
 
 [[https://github.com/ankiw/Lab-Assignment-ASE/blob/master/LAB8/Documentation/TestCase%20Triangle.bmp]]
  
 
-3.	Test Case - Area of Circle
+3.Test Case - Area of Circle
 
 [[https://github.com/ankiw/Lab-Assignment-ASE/blob/master/LAB8/Documentation/TestCase%20Triangle.bmp]]
 
  
-4.	Test Case - Circumference of Circle
+4.Test Case - Circumference of Circle
 [[https://github.com/ankiw/Lab-Assignment-ASE/blob/master/LAB8/Documentation/TestCase%20Cicumference%20of%20Circle.bmp]]
  
