@@ -11,3 +11,8 @@ I have used an alchemy api with a sentimental analysis which is used for extract
 [[https://github.com/ankiw/Lab-Assignment-ASE/blob/master/LAB9/Documentation/Capture2.PNG]]
 
 [[https://github.com/ankiw/Lab-Assignment-ASE/blob/master/LAB9/Documentation/Capture3.PNG]]
+
+
+[[https://github.com/ankiw/Lab-Assignment-ASE/blob/master/LAB9/Documentation/Capture4.PNG]]
+
+[[https://github.com/ankiw/Lab-Assignment-ASE/blob/master/LAB9/Documentation/rename.PNG]]
