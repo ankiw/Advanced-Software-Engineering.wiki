@@ -1,7 +1,7 @@
 
 
 
-I have used an alchemy api for getting the positive and negative response and sentimental analysis which is used for extracting sentiments for URL and used Google Map API to find the user location
+I have used an alchemy api for getting the positive and negative response and sentimental analysis which is used for extracting sentiments for URL .
 
 [[https://github.com/ankiw/Lab-Assignment-ASE/blob/master/LAB9/Documentation/Capture1.PNG]]
 
