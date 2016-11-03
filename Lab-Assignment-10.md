@@ -39,6 +39,16 @@ Here also we can see the details of the user.
 
  -Provide options for update or delete user data 
 
+Now i am updating the details of the user.
+I have changed the Last name of the user from W to Wankhede.
+
+
+[[https://github.com/ankiw/Lab-Assignment-ASE/blob/master/LAB10/Documentation/updatedsuccessfully.png]]
+
+
+
+
+[[https://github.com/ankiw/Lab-Assignment-ASE/blob/master/LAB10/Documentation/updatemlab.PNG]]
 
 
 3. Deploy your application on to Amazon instance and share the URL.
