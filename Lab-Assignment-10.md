@@ -22,5 +22,23 @@
 
   
  -After signup/login, in next page display all the users and details of user 
+
+In mongdb the registered user details is showing below:
+
+[[https://github.com/ankiw/Lab-Assignment-ASE/blob/master/LAB10/Documentation/accountcreateonmongodb.png]]
+
+
+
+Here also we can see the details of the user.
+
+[[https://github.com/ankiw/Lab-Assignment-ASE/blob/master/LAB10/Documentation/updateaccount.png]]
+
+
+
+
+
  -Provide options for update or delete user data 
+
+
+
 3. Deploy your application on to Amazon instance and share the URL.
