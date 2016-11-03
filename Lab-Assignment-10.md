@@ -83,4 +83,6 @@ Deleting the user.
 
 3.5 URl will be getting generated
 
+http://assignment10.2pset3b38v.us-west-2.elasticbeanstalk.com
+
 
