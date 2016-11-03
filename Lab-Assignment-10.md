@@ -59,19 +59,27 @@ Deleting the user.
 
 3.1 After Signin to console we need to choose elastic beamstack
 
+
 [[https://github.com/ankiw/Lab-Assignment-ASE/blob/master/LAB10/Documentation/AWS1.png]]
+
 
 3.2 Create new application
 
+
 [[https://github.com/ankiw/Lab-Assignment-ASE/blob/master/LAB10/Documentation/AWS3.png]]
+
 
 3.3 Create new enviorment and choose tomcat as your platform
 
+
 [[https://github.com/ankiw/Lab-Assignment-ASE/blob/master/LAB10/Documentation/AWS5.png]]
+
 
 3.4 Application get deploy to AWS and generate URL
 
+
 [[https://github.com/ankiw/Lab-Assignment-ASE/blob/master/LAB10/Documentation/AWS6.png]]
+
 
 3.5 URl will be getting generated
 
